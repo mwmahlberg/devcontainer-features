@@ -1,0 +1,18 @@
+{
+    "typescript_and_eslint": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "npm-packages": {
+                "packages": "typescript,eslint"
+            }
+        }
+    },
+    "whitespace_separated_packages": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "npm-packages": {
+                "packages": "typescript npm-check-updates"
+            }
+        }
+    }
+}

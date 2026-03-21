@@ -1,0 +1,24 @@
+{
+    "name": "Global npm Packages",
+    "id": "npm-packages",
+    "version": "1.0.0",
+    "description": "Installs a list of npm packages globally after the Node.js feature is available.",
+    "dependsOn": {
+        "ghcr.io/devcontainers/features/node:1": {}
+    },
+    "options": {
+        "packages": {
+            "type": "string",
+            "proposals": [
+                "typescript",
+                "typescript,eslint",
+                "typescript eslint npm-check-updates"
+            ],
+            "default": "",
+            "description": "Comma-, space-, or newline-separated npm packages to install globally."
+        }
+    },
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/node"
+    ]
+}
